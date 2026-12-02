@@ -1,0 +1,17 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*service-account*.json
+*.pem
+*.p8
+*.p12
+*.key
+*.jks
+
+# Dependencies & Build
+node_modules/
+.expo/
+dist/
+web-build/
+.DS_Store
